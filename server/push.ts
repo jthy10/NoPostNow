@@ -1,4 +1,4 @@
-import webpush from "web-push";
+import * as webpush from "web-push";
 import { inQuietHours } from "../lib/quiet-hours.ts";
 import { config } from "./runtime.ts";
 import { PUSH_SERVICE } from "./rules.ts";
